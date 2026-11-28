@@ -60,7 +60,7 @@ if BetterLib.FirstRun then
         --warn("No built-in saveinstance exists, using SynSaveInstance and wrapper...")
         if game:GetService("RunService"):IsStudio() then return function() error("Cannot run in Roblox Studio!") end end
         local Params = {
-            RepoURL = "https://raw.githubusercontent.com/luau/SynSaveInstance/main/",
+            RepoURL = "https://raw.githubusercontent.com/rbxlx/UniversalSynSaveInstance/main/",
             SSI = "saveinstance",
         }
         local synsaveinstance = loadstring(BetterLib.Get(Params.RepoURL .. Params.SSI .. ".luau"), Params.SSI)()
