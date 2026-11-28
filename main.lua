@@ -63,7 +63,7 @@ if BetterLib.FirstRun then
             RepoURL = "https://raw.githubusercontent.com/luau/SynSaveInstance/main/",
             SSI = "saveinstance",
         }
-        local synsaveinstance = loadstring(oldgame:HttpGet(Params.RepoURL .. Params.SSI .. ".luau", true), Params.SSI)()
+        local synsaveinstance = loadstring(BetterLib.Get(Params.RepoURL .. Params.SSI .. ".luau"), Params.SSI)()
     
         local function wrappedsaveinstance(obj, filepath, options)
             options["FilePath"] = filepath
